@@ -1,0 +1,12 @@
+[package]
+name = "agent-topic-tracker"
+version = "0.1.0"
+edition = "2021"
+description = "Track which topics have been covered in a conversation"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/agent-topic-tracker-rs"
+keywords = ["llm", "agent", "topics", "conversation", "tracking"]
+categories = ["text-processing"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
